@@ -17,7 +17,7 @@ import os
 import sys
 
 # The entry: one line, 17 words, 89 characters.
-ENTRY = "Next week, the stars say your portfolio moons at 3am \u2014 the night after you panic-sold it."
+ENTRY = "Next week, the stars say your portfolio moons at 3am \u2014 the night after you panic-sold the bottom."
 
 MAX_CHARS = 140
 MAX_WORDS = 20

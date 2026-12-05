@@ -11,7 +11,7 @@ phrasing, no stock astrology or stock trading slang.
 
 | # | Words | Chars | Line |
 |---|-------|-------|------|
-| 1 | 17 | 89 | Next week, the stars say your portfolio moons at 3am — the night after you panic-sold it. |
+| 1 | 18 | 97 | Next week, the stars say your portfolio moons at 3am — the night after you panic-sold the bottom. |
 | 2 | 16 | 83 | Next week, Jupiter blesses your wallet with a 10x — on the coin you sold yesterday. |
 | 3 | 17 | 89 | Next week, the stars say your portfolio will moon — right after you panic-sell it at 3am. |
 | 4 | 16 | 89 | Next week, Mercury retrograde in your wallet: your diamond hands will fold over a 4% dip. |
@@ -46,12 +46,12 @@ phrasing, no stock astrology or stock trading slang.
 - **#2 (Jupiter):** strong twist — the 10x lands on the coin you already sold.
   Horoscope frame is clear ("Jupiter blesses your wallet"). Loses narrowly to
   #1 because "you sold yesterday" is a flatter ending than #1's "the night
-  after you panic-sold it": #1 names the *act* (panic-selling) and the *hour*
+  after you panic-sold the bottom": #1 names the *act* (panic-selling) and the *hour*
   (3am), which is the judge's own persona, and "moons" carries both the pump
   and the lunar image.
 - **#3:** nearly identical to #1 but weaker — "will moon — right after you
   panic-sell it" states the sequence plainly, while #1's "moons at 3am — the
-  night after you panic-sold it" puts the punchline in the past tense, making
+  night after you panic-sold the bottom" puts the punchline in the past tense, making
   the loss already final, which stings more.
 - **#10:** a good one-liner (green candle in the coin you just left), but the
   twist is the same shape as #2/#1 and the horoscope frame ("the stars
@@ -59,12 +59,12 @@ phrasing, no stock astrology or stock trading slang.
 
 ## Pick: #1
 
-> Next week, the stars say your portfolio moons at 3am — the night after you panic-sold it.
+> Next week, the stars say your portfolio moons at 3am — the night after you panic-sold the bottom.
 
 Why it wins against the field: it satisfies criterion 1 outright ("Next week",
 "the stars say", "your portfolio"); the laugh comes from a genuine reversal
 (the moon arrives only once you are out of the trade); the truth is the most
-universal degen experience there is (panic-selling the bottom at 3am); at 17
-words and 89 characters every word earns its place ("moons" is both pump and
+universal degen experience there is (panic-selling the bottom at 3am); at 18
+words and 97 characters every word earns its place ("moons" is both pump and
 moon, "3am" is the judge's own hour); and the phrasing avoids every stock
 phrase on the banned list — no diamond hands, no HODL, no "to the moon".
